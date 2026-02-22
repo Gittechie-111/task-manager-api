@@ -47,7 +47,7 @@ A RESTful API built with Flask and MySQL for managing tasks. This project demons
 | DELETE | `/api/tasks/{id}` | Delete task |
 
 ## 👨‍💻 Author
-[Your Name] - [Your GitHub Profile Link]
+GIttechie-111 - https://github.com/Gittechie-111
 
 ## 📅 Project Timeline
 Built as a personal project to demonstrate backend development skills.
